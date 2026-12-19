@@ -15,7 +15,7 @@ exit /b %RC%
 ### POWERSHELL_PAYLOAD ###
 $ErrorActionPreference = 'Stop'
 
-$AppName = 'PC Facilitado - Network Optimizer (Windows)'
+$AppName = 'Network Optimizer (Windows)'
 $StateRoot = Join-Path $env:ProgramData 'PCFacilitadoNetworkOptimizer'
 $BackupFile = Join-Path $StateRoot 'backup.json'
 $ReportDir = Join-Path $env:USERPROFILE 'NetworkOptimizer-Reports'
