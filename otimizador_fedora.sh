@@ -81,7 +81,7 @@ show_header() {
 }
 
 ask_cs2_target() {
-    read -r -p "IP ou domínio do servidor CS2 (Enter para pular): " CS2_TARGET
+    read -r -p "IP ou domínio do servidor de teste (Enter para pular): " CS2_TARGET
     if [[ -n "$CS2_TARGET" && ! "$CS2_TARGET" =~ ^[A-Za-z0-9][A-Za-z0-9.-]{0,252}$ ]]; then
         echo "Formato não reconhecido; teste específico do CS2 será ignorado."
         CS2_TARGET=""
